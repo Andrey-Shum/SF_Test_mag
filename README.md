@@ -1,1 +1,3 @@
-# SF_Test_mag
+# SF Test Mag
+
+Учебный проект интернет-магазина книг Bookshop.
