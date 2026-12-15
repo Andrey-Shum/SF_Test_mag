@@ -1,0 +1,18 @@
+export const categories = [
+  { id: 'architecture', name: 'Architecture', query: 'subject:Architecture' },
+  { id: 'art', name: 'Art & Fashion', query: 'subject:Art' },
+  { id: 'biography', name: 'Biography', query: 'subject:Biography & Autobiography' },
+  { id: 'business', name: 'Business', query: 'subject:Business' },
+  { id: 'crafts', name: 'Crafts & Hobbies', query: 'subject:Crafts & Hobbies' },
+  { id: 'drama', name: 'Drama', query: 'subject:Drama' },
+  { id: 'fiction', name: 'Fiction', query: 'subject:Fiction' },
+  { id: 'food', name: 'Food & Drink', query: 'subject:Cooking' },
+  { id: 'health', name: 'Health & Wellbeing', query: 'subject:Health & Fitness' },
+  { id: 'history', name: 'History & Politics', query: 'subject:History' },
+  { id: 'humor', name: 'Humor', query: 'subject:Humor' },
+  { id: 'poetry', name: 'Poetry', query: 'subject:Poetry' },
+  { id: 'psychology', name: 'Psychology', query: 'subject:Psychology' },
+  { id: 'science', name: 'Science', query: 'subject:Science' },
+  { id: 'technology', name: 'Technology', query: 'subject:Technology' },
+  { id: 'travel', name: 'Travel & Maps', query: 'subject:Travel' },
+];

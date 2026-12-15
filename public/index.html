@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Bookshop — книжный интернет-магазин" />
+    <title>Bookshop — книжный магазин</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <a class="header__logo" href="#" aria-label="Bookshop — главная">BOOK<span>SHOP</span></a>
+        <nav class="header__nav" aria-label="Главная навигация">
+          <a class="header__link header__link--active" href="#">Books</a>
+          <a class="header__link" href="#">Audiobooks</a>
+          <a class="header__link" href="#">Stationery &amp; Gifts</a>
+          <a class="header__link" href="#">Blog</a>
+        </nav>
+        <div class="header__actions">
+          <button class="header__icon" type="button" aria-label="Профиль"><span class="icon-user"></span></button>
+          <button class="header__icon" type="button" aria-label="Поиск"><span class="icon-search"></span></button>
+          <button class="header__icon header__cart" type="button" aria-label="Корзина">
+            <span class="icon-bag"></span><span class="header__cart-count" id="cart-count" hidden>0</span>
+          </button>
+        </div>
+      </header>
+      <main class="main">
+        <section class="promo" aria-label="Акции">
+          <div class="promo__slider">
+            <div class="promo__slides" id="promo-slides">
+              <a class="promo__slide promo__slide--one" href="#" aria-label="Большая книжная распродажа"></a>
+              <a class="promo__slide promo__slide--two" href="#" aria-label="Новые книги сезона"></a>
+              <a class="promo__slide promo__slide--three" href="#" aria-label="Читайте больше"></a>
+            </div>
+            <div class="promo__dots" id="promo-dots" aria-label="Слайды"></div>
+          </div>
+          <div class="promo__offers">
+            <a class="promo__offer promo__offer--first" href="#"><span>Скидки до 30%</span><strong>ТВОЯ НОВАЯ КНИГА</strong></a>
+            <a class="promo__offer promo__offer--second" href="#"><span>Подборка недели</span><strong>ЧИТАЙ И ВДОХНОВЛЯЙСЯ</strong></a>
+          </div>
+        </section>
+        <section class="catalog" aria-label="Каталог книг">
+          <aside class="catalog__sidebar">
+            <h2 class="catalog__title">Categories</h2>
+            <nav class="categories" id="categories" aria-label="Категории книг"></nav>
+          </aside>
+          <div class="catalog__content">
+            <div class="catalog__heading">
+              <h1 class="catalog__heading-title" id="category-title">Books</h1>
+              <span class="catalog__status" id="catalog-status" aria-live="polite"></span>
+            </div>
+            <div class="books" id="books" aria-live="polite"></div>
+            <button class="catalog__more" id="load-more" type="button">Load more</button>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">BOOKSHOP <span>Find your next favorite book.</span></footer>
+    </div>
+  </body>
+</html>
