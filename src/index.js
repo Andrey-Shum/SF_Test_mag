@@ -160,6 +160,7 @@ booksElement.addEventListener('error', (event) => {
   }
 }, true);
 
+titleElement.textContent = activeCategory.name;
 renderCategories();
 renderCartCount();
 initSlider();
